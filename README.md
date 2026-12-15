@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is retired.** It became **Network Console** and moved to [rzv1dk/cockpit-network](https://github.com/rzv1dk/cockpit-network), which carries its full history. It gets no further updates or releases here. Install and update with **Settings → Plugins** ([cockpit-settings](https://github.com/rzv1dk/cockpit-settings)), which replaces the old Tailscale page automatically.
+
 # Network Console for Cockpit
 
 A [Cockpit](https://cockpit-project.org/) page for a server's network: what it is connected to and how much it uses, the firewall, port forwarding, proxies that publish services by name or port, and [Tailscale](https://tailscale.com/). It uses the same layout as Settings, Storage Console, Cloud Sync and Media Manager, and appears under **System** in Cockpit's menu as **Network Console**. It grew out of the Tailscale plugin (`cockpit-tailscale`) and replaces it, and it takes over Settings' Firewall page and its standard web ports redirect.
