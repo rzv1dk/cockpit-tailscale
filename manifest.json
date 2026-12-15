@@ -2,13 +2,6 @@
     "version": 0,
     "requires": { "cockpit": "300" },
     "menu": {
-        "index": {
-            "label": "Network Console",
-            "order": 41,
-            "keywords": [
-                { "matches": ["network", "firewall", "ufw", "port", "forwarding", "redirect", "proxy", "reverse proxy", "caddy", "socat",
-                              "nat", "traffic", "usage", "bandwidth", "vnstat", "tailscale", "vpn", "tailnet", "funnel", "serve", "interfaces"] }
-            ]
-        }
+        "index": { "label": "Tailscale (moved)", "order": 42 }
     }
 }
